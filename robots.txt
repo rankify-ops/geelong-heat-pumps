@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://geelongheatpumps.com.au/sitemap.xml
